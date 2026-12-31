@@ -73,13 +73,13 @@ Si agregás clases nuevas de Tailwind en el HTML, corré `npm run build` antes d
 
 ### Hotmart (botones de compra)
 
-Los 7 botones de compra usan el marcador:
+Los 7 botones de compra apuntan al checkout de Hotmart:
 
 ```
-[URL DEL CHECKOUT DE HOTMART]
+https://pay.hotmart.com/M109300160D
 ```
 
-Cuando crees el producto en Hotmart, buscá y reemplazá ese marcador por el link del checkout (por ejemplo `https://pay.hotmart.com/XXXXXXXXX`). No hay que tocar nada más.
+Para cambiarlo, reemplazá esa URL en `index.html`.
 
 ### Video de presentación (YouTube)
 
@@ -128,7 +128,7 @@ Cuando tengas el dominio, agregá en `<head>` de `index.html` las etiquetas pend
 
 ## Pendientes antes de publicar
 
-- Reemplazar `[URL DEL CHECKOUT DE HOTMART]` por el link real del checkout. Precio de la página: **$49 USD** (antes $129 USD) · garantía de 7 días · pago único o hasta 2 cuotas.
+- Checkout de Hotmart cargado: `https://pay.hotmart.com/M109300160D`. Precio de la página: **$49 USD** (antes $129 USD) · garantía de 7 días · pago único o hasta 2 cuotas.
 - Subir el video de presentación a YouTube y pegar su ID en `data-youtube-id` (ver arriba).
 - Las fotos de los testimonios son las mismas de Alemán Completo; se pueden cambiar en `assets/img/testimonio-*.webp`.
 - El precio tachado ($129 USD) es el precio de referencia usado en la página; ajustalo si el precio normal del producto en Hotmart es otro.

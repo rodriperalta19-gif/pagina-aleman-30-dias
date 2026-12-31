@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Mulish, 'Segoe UI', Arial, sans-serif">
+  <title>Ilustración de Alemania con monumentos emblemáticos en negro, rojo y dorado</title>
+
+  <rect width="1200" height="800" fill="#FBF8F1"/>
+
+  <!-- Sol dorado -->
+  <circle cx="600" cy="370" r="268" fill="#F5C400"/>
+  <circle cx="600" cy="370" r="268" fill="none" stroke="#141414" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+
+  <!-- Suelo -->
+  <rect x="0" y="690" width="1200" height="110" fill="#141414"/>
+  <rect x="0" y="684" width="1200" height="6" fill="#D21F2B"/>
+
+  <g fill="#141414">
+    <!-- Puerta de Brandeburgo -->
+    <g>
+      <rect x="86" y="640" width="168" height="50"/>
+      <rect x="76" y="616" width="188" height="26"/>
+      <rect x="76" y="498" width="188" height="26"/>
+      <rect x="96" y="466" width="148" height="34"/>
+      <rect x="106" y="524" width="18" height="94"/>
+      <rect x="142" y="524" width="18" height="94"/>
+      <rect x="178" y="524" width="18" height="94"/>
+      <rect x="214" y="524" width="18" height="94"/>
+      <rect x="146" y="436" width="60" height="32"/>
+      <rect x="166" y="414" width="16" height="24"/>
+      <rect x="134" y="424" width="18" height="16"/>
+      <rect x="200" y="424" width="18" height="16"/>
+    </g>
+
+    <!-- Catedral de Colonia -->
+    <g>
+      <rect x="304" y="566" width="128" height="124"/>
+      <polygon points="304,566 332,376 360,566"/>
+      <polygon points="376,566 404,376 432,566"/>
+      <rect x="356" y="512" width="24" height="78"/>
+      <polygon points="356,512 368,470 380,512"/>
+      <rect x="330" y="392" width="8" height="30"/>
+      <rect x="402" y="392" width="8" height="30"/>
+      <rect x="330" y="376" width="8" height="20" fill="#D21F2B"/>
+      <rect x="402" y="376" width="8" height="20" fill="#D21F2B"/>
+    </g>
+
+    <!-- Torre de televisión de Berlín -->
+    <g>
+      <polygon points="512,690 518,404 546,404 552,690"/>
+      <circle cx="532" cy="376" r="54"/>
+      <rect x="526" y="228" width="12" height="100"/>
+      <rect x="526" y="216" width="12" height="16" fill="#D21F2B"/>
+      <rect x="494" y="662" width="76" height="28"/>
+      <path d="M504 372 h56 M504 352 h56 M504 392 h56" stroke="#FBF8F1" stroke-width="4" fill="none"/>
+    </g>
+
+    <!-- Castillo de Neuschwanstein -->
+    <g>
+      <rect x="644" y="548" width="126" height="142"/>
+      <polygon points="644,548 707,484 770,548"/>
+      <rect x="620" y="582" width="34" height="108"/>
+      <polygon points="614,582 637,524 660,582"/>
+      <rect x="774" y="498" width="46" height="192"/>
+      <polygon points="766,498 797,424 828,498"/>
+      <rect x="668" y="596" width="16" height="26" fill="#FBF8F1"/>
+      <rect x="706" y="596" width="16" height="26" fill="#FBF8F1"/>
+      <rect x="744" y="596" width="16" height="26" fill="#FBF8F1"/>
+      <rect x="668" y="644" width="16" height="26" fill="#FBF8F1"/>
+      <rect x="744" y="644" width="16" height="26" fill="#FBF8F1"/>
+      <rect x="790" y="540" width="14" height="24" fill="#FBF8F1"/>
+    </g>
+
+    <!-- Reichstag con cúpula -->
+    <g>
+      <rect x="866" y="604" width="160" height="86"/>
+      <rect x="856" y="586" width="180" height="20"/>
+      <rect x="874" y="556" width="34" height="32"/>
+      <rect x="984" y="556" width="34" height="32"/>
+      <path d="M912 604 a44 44 0 0 1 88 0 z"/>
+      <rect x="950" y="546" width="8" height="34"/>
+      <path d="M926 604 v-22 M944 604 v-34 M966 604 v-34 M984 604 v-22" stroke="#FBF8F1" stroke-width="4" fill="none"/>
+      <rect x="884" y="632" width="18" height="30" fill="#FBF8F1"/>
+      <rect x="918" y="632" width="18" height="30" fill="#FBF8F1"/>
+      <rect x="952" y="632" width="18" height="30" fill="#FBF8F1"/>
+      <rect x="986" y="632" width="18" height="30" fill="#FBF8F1"/>
+    </g>
+
+    <!-- Aerogenerador -->
+    <g>
+      <polygon points="1078,690 1086,466 1094,690"/>
+      <circle cx="1086" cy="458" r="12"/>
+      <path d="M1086 458 L1086 372 M1086 458 L1156 492 M1086 458 L1018 496" stroke="#141414" stroke-width="10" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- Edificio moderno -->
+    <g>
+      <rect x="1136" y="524" width="54" height="166"/>
+      <rect x="1146" y="546" width="10" height="14" fill="#FBF8F1"/>
+      <rect x="1166" y="546" width="10" height="14" fill="#FBF8F1"/>
+      <rect x="1146" y="578" width="10" height="14" fill="#FBF8F1"/>
+      <rect x="1166" y="578" width="10" height="14" fill="#FBF8F1"/>
+      <rect x="1146" y="610" width="10" height="14" fill="#FBF8F1"/>
+      <rect x="1166" y="610" width="10" height="14" fill="#FBF8F1"/>
+      <rect x="1156" y="494" width="14" height="30"/>
+    </g>
+  </g>
+
+  <!-- Rótulo -->
+  <text x="600" y="748" font-size="42" font-weight="800" fill="#F5C400" text-anchor="middle" letter-spacing="14">DEUTSCHLAND</text>
+  <text x="600" y="778" font-size="19" font-weight="600" fill="#C8C6C5" text-anchor="middle" letter-spacing="3">ALEMANIA · AUSTRIA · SUIZA</text>
+</svg>

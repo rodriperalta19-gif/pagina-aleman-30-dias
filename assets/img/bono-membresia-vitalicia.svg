@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" font-family="Mulish, 'Segoe UI', Arial, sans-serif">
+  <title>Membresía vitalicia — un solo pago, acceso para siempre</title>
+
+  <rect x="0" y="0" width="900" height="160" rx="18" fill="#141414"/>
+  <rect x="0" y="152" width="900" height="8" rx="4" fill="#F5C400"/>
+
+  <!-- Insignia: símbolo de infinito -->
+  <rect x="32" y="30" width="98" height="98" rx="26" fill="#F5C400"/>
+  <path d="M81 79 C 71 61, 51 61, 51 79 C 51 97, 71 97, 81 79 C 91 61, 111 61, 111 79 C 111 97, 91 97, 81 79 Z"
+        fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Texto -->
+  <text x="162" y="74" font-size="30" font-weight="800" fill="#FBF8F1">Membresía vitalicia</text>
+  <text x="162" y="112" font-size="19" font-weight="600" fill="#F5C400">Un solo pago · acceso para siempre</text>
+
+  <!-- Marca de agua: reloj -->
+  <g fill="none" stroke="#F5C400" stroke-width="8" stroke-linecap="round" opacity="0.22">
+    <circle cx="812" cy="80" r="44"/>
+    <path d="M812 52 v30 l22 14"/>
+  </g>
+</svg>

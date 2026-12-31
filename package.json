@@ -1,8 +1,8 @@
 {
-  "name": "aleman-completo-ventas",
+  "name": "pagina-aleman-30-dias",
   "version": "1.0.0",
   "private": true,
-  "description": "Pagina de ventas del curso Alemán Completo (A1-C1) - Afiliados Alma",
+  "description": "Pagina de ventas del curso Alemán en 30 días: de 0 a A2 para trabajar en Alemania - Afiliados Alma",
   "license": "UNLICENSED",
   "scripts": {
     "build": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.css --minify",

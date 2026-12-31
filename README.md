@@ -101,26 +101,22 @@ Botón flotante con el número `+54 9 2604-222512` y mensaje precargado sobre Al
 
 ## Publicación en GitHub + Vercel
 
-### 1. Crear el repositorio en GitHub
+Ya publicado:
 
-Con la cuenta `rodriperalta19-gif`, creá un repositorio nuevo (sin README) llamado, por ejemplo, `pagina-aleman-30-dias`. **No** uses `pagina-aleman`, que es el curso Alemán Completo.
+- Repositorio: <https://github.com/rodriperalta19-gif/pagina-aleman-30-dias> (cuenta `rodriperalta19-gif`; es un repo nuevo, distinto de `pagina-aleman`).
+- Página en producción: <https://pagina-aleman-30-dias.vercel.app/>
+- Proyecto Vercel: `pagina-aleman-30-dias`, conectado al repo de GitHub. Cada push a la rama `main` redeploya solo.
+- Configuración de Vercel: Framework **Other**, Build Command `npm run build`, Output Directory `.` (ya está en `vercel.json`).
 
-### 2. Subir el código
+Para subir cambios:
 
 ```bash
-git remote add origin https://github.com/rodriperalta19-gif/pagina-aleman-30-dias.git
-git branch -M main
-git push -u origin main
+git add -A
+git commit -m "Descripción del cambio"
+git push
 ```
 
-### 3. Conectar Vercel
-
-1. Entrá a Vercel y elegí **Add New → Project**.
-2. Importá el repositorio `pagina-aleman-30-dias`.
-3. Framework Preset: **Other**. Build Command: `npm run build`. Output Directory: `.` (ya está en `vercel.json`).
-4. Deploy.
-
-### 4. Dominio
+### Dominio
 
 Cuando tengas el dominio, agregá en `<head>` de `index.html` las etiquetas pendientes: `og:url`, `og:image`, `twitter:image` y `link rel="canonical"` (requieren URL absoluta).
 

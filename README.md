@@ -85,11 +85,12 @@ Para cambiarlo, reemplazá esa URL en `index.html`.
 
 La sección "Por dentro de una clase" ya tiene la miniatura local (`assets/img/clase-en-pantalla.png`) y el reproductor listo. Mientras no haya video, la miniatura dice **"VIDEO DE PRESENTACIÓN · PRÓXIMAMENTE"** y el clic lleva a la sección de compra.
 
-Para activarlo:
-1. Subí el video a YouTube.
-2. En `index.html`, buscá `id="demo-video"`.
-3. Poné el ID del video (los 11 caracteres después de `watch?v=`) en `data-youtube-id=""`.
-4. Cambiá el `href="#comprar"` por la URL del video.
+El video de presentación ya está activo: https://youtu.be/ca2eCuRbmUY (ID `ca2eCuRbmUY`).
+
+Si cambia el video:
+1. En `index.html`, buscá `id="demo-video"`.
+2. Poné el ID del video (los 11 caracteres después de `youtu.be/` o `watch?v=`) en `data-youtube-id`.
+3. Cambiá el `href` por la URL del video.
 
 `assets/js/main.js` carga el reproductor con `youtube-nocookie.com` solo al hacer clic.
 
@@ -125,6 +126,6 @@ Cuando tengas el dominio, agregá en `<head>` de `index.html` las etiquetas pend
 ## Pendientes antes de publicar
 
 - Checkout de Hotmart cargado: `https://pay.hotmart.com/M109300160D`. Precio de la página: **$49 USD** (antes $129 USD) · garantía de 7 días · pago único o hasta 2 cuotas.
-- Subir el video de presentación a YouTube y pegar su ID en `data-youtube-id` (ver arriba).
+- Video de presentación de YouTube cargado: https://youtu.be/ca2eCuRbmUY.
 - Las fotos de los testimonios son las mismas de Alemán Completo; se pueden cambiar en `assets/img/testimonio-*.webp`.
 - El precio tachado ($129 USD) es el precio de referencia usado en la página; ajustalo si el precio normal del producto en Hotmart es otro.
